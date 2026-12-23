@@ -1,0 +1,1060 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91快手视频_短视频创作精选平台_快手热门视频合集</title>
+<meta name="description" content="91快手视频聚合平台，汇集热门快手短视频、原创创作者作品与分类精选内容，支持搜索筛选、点赞收藏，随时发现有趣的短视频。">
+<meta name="keywords" content="91快手视频,快手短视频,短视频精选,快手热门视频,原创短视频">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="91快手视频_短视频创作精选平台_快手热门视频合集">
+<meta property="og:description" content="91快手视频聚合平台，汇集热门快手短视频与原创创作者作品，分类筛选、点赞收藏，发现有趣内容。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b21b6;
+  --brand-2:#7c3aed;
+  --brand-soft:#ede9fe;
+  --accent:#f97316;
+  --accent-soft:#fff1e6;
+  --ink:#1f1b2e;
+  --ink-2:#4b4661;
+  --ink-3:#7b7690;
+  --line:#e5e2ee;
+  --bg:#f7f6fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 30px rgba(60,40,120,.08);
+  --shadow-lg:0 16px 46px rgba(60,40,120,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* 顶部条 */
+.topbar{background:linear-gradient(90deg,#2e1065,#5b21b6 60%,#7c3aed);color:#e9e3ff;font-size:.82rem;}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 0;flex-wrap:wrap;}
+.topbar span{opacity:.92;}
+
+/* 导航 */
+header.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.28rem;font-weight:800;letter-spacing:.5px;color:var(--brand);}
+.logo .dot{
+  width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;box-shadow:0 6px 16px rgba(124,58,237,.35);
+}
+.nav-toggle{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+nav ul{display:flex;gap:.3rem;flex-wrap:wrap;}
+nav a{
+  display:block;padding:.5rem .9rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand);}
+nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(circle at 12% 20%,rgba(249,115,22,.35),transparent 45%),
+    radial-gradient(circle at 88% 10%,rgba(124,58,237,.5),transparent 50%),
+    linear-gradient(150deg,#1c1236,#31136b 55%,#4c1d95);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.6;pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;padding:3.4rem 0 3.6rem;}
+.hero-tag{
+  display:inline-block;padding:.3rem .8rem;border-radius:999px;font-size:.8rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,3.6vw,2.9rem);letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:#ffd7b0;}
+.hero p.lead{margin:1rem 0 1.6rem;font-size:1.02rem;color:#e3dafd;max-width:44ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.4rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#fb923c);color:#231000;box-shadow:0 10px 24px rgba(249,115,22,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(249,115,22,.45);}
+.btn-ghost{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2.2rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd7b0;}
+.hero-stats div span{font-size:.82rem;color:#c9bdf5;}
+.hero-visual{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.2);
+  box-shadow:0 24px 60px rgba(0,0,0,.35);transform:rotate(-1.2deg);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* 通用section */
+section{padding:3.4rem 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head .kicker{
+  color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+  display:block;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.4vw,1.95rem);margin-bottom:.7rem;}
+.section-head p{color:var(--ink-3);margin:0;font-size:.97rem;}
+
+/* 搜索筛选 */
+.filter-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);margin-bottom:1.8rem;
+}
+.search-row{display:flex;gap:.7rem;flex-wrap:wrap;}
+.search-box{flex:1 1 260px;position:relative;}
+.search-box input{
+  width:100%;padding:.78rem 1rem .78rem 2.5rem;border-radius:12px;border:1px solid var(--line);
+  background:#fbfaff;font-size:.95rem;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(124,58,237,.12);outline:none;}
+.search-box .ico{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:1rem;}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem;}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fbfaff;
+  font-size:.85rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-tip{font-size:.85rem;color:var(--ink-3);margin-top:.9rem;}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* 视频卡片网格 */
+.video-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;
+}
+.video-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.video-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#d7cdf5;}
+.thumb{position:relative;overflow:hidden;background:#efeafc;}
+.thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.video-card:hover .thumb img{transform:scale(1.06);}
+.thumb .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,27,46,.78);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:8px;backdrop-filter:blur(4px);
+}
+.thumb .dur{
+  position:absolute;bottom:.7rem;right:.7rem;background:rgba(0,0,0,.7);color:#fff;
+  font-size:.72rem;padding:.15rem .5rem;border-radius:6px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.6rem;flex:1;}
+.card-body h3{font-size:1.02rem;line-height:1.5;}
+.card-body p{font-size:.88rem;color:var(--ink-3);margin:0;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.78rem;color:var(--ink-3);}
+.card-actions{display:flex;gap:.5rem;align-items:center;border-top:1px solid var(--line);padding-top:.7rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;color:var(--ink-2);
+  padding:.32rem .6rem;border-radius:9px;transition:.2s;border:1px solid transparent;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand);}
+.act.liked{color:#e11d48;background:#ffe9ee;}
+.act.saved{color:var(--brand);background:var(--brand-soft);border-color:#d8ccf7;}
+
+/* 榜单 */
+.list-layout{display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:start;}
+.rank-list{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.6rem;box-shadow:var(--shadow);}
+.rank-item{
+  display:flex;gap:.9rem;align-items:center;padding:.8rem .8rem;border-radius:12px;transition:background .2s;
+}
+.rank-item:hover{background:#faf8ff;}
+.rank-no{
+  width:30px;height:30px;flex:0 0 30px;border-radius:9px;display:grid;place-items:center;
+  font-weight:800;font-size:.86rem;background:var(--brand-soft);color:var(--brand);
+}
+.rank-item:nth-child(1) .rank-no{background:linear-gradient(135deg,#f59e0b,#fbbf24);color:#3b2300;}
+.rank-item:nth-child(2) .rank-no{background:linear-gradient(135deg,#94a3b8,#cbd5e1);color:#1e293b;}
+.rank-item:nth-child(3) .rank-no{background:linear-gradient(135deg,#d97706,#f59e0b);color:#fff;}
+.rank-item .r-txt{flex:1;min-width:0;}
+.rank-item .r-txt strong{display:block;font-size:.94rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.rank-item .r-txt span{font-size:.78rem;color:var(--ink-3);}
+.rank-item .r-num{font-size:.8rem;color:var(--accent);font-weight:700;}
+.aside-card{
+  background:linear-gradient(160deg,#241246,#4c1d95);color:#fff;border-radius:var(--radius);
+  padding:1.5rem 1.4rem;box-shadow:var(--shadow-lg);
+}
+.aside-card h3{font-size:1.1rem;margin-bottom:.6rem;}
+.aside-card p{font-size:.88rem;color:#d6cbf7;margin:0 0 1rem;}
+.aside-card ul li{font-size:.86rem;padding:.45rem 0;border-bottom:1px dashed rgba(255,255,255,.18);color:#e6defc;}
+.aside-card ul li:last-child{border-bottom:0;}
+
+/* 关联词 */
+.tag-cloud{display:flex;flex-wrap:wrap;gap:.6rem;}
+.tag-cloud a{
+  padding:.5rem 1.05rem;border-radius:999px;background:#fff;border:1px solid var(--line);
+  font-size:.88rem;color:var(--ink-2);transition:.2s;
+}
+.tag-cloud a:hover{background:var(--brand);color:#fff;border-color:var(--brand);transform:translateY(-2px);}
+
+/* 文章/资讯 */
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;}
+.article-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);transition:transform .2s,border-color .2s;
+}
+.article-card:hover{transform:translateY(-4px);border-color:#d7cdf5;}
+.article-card .date{font-size:.76rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px;}
+.article-card h3{font-size:1.02rem;margin:.5rem 0 .6rem;}
+.article-card p{font-size:.88rem;color:var(--ink-3);margin:0;}
+.reader-link{display:inline-block;margin-top:.9rem;font-size:.85rem;color:var(--brand);font-weight:700;}
+
+/* 评论 */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);}
+.comment-item{display:flex;gap:.85rem;padding:.9rem 0;border-bottom:1px solid var(--line);}
+.comment-item:last-child{border-bottom:0;}
+.avatar{
+  width:40px;height:40px;flex:0 0 40px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:700;font-size:.9rem;
+}
+.comment-item .c-body{flex:1;min-width:0;}
+.comment-item .c-body strong{font-size:.9rem;}
+.comment-item .c-body time{font-size:.74rem;color:var(--ink-3);margin-left:.5rem;}
+.comment-item .c-body p{margin:.3rem 0 0;font-size:.88rem;color:var(--ink-2);}
+.hidden-comments{display:none;}
+.comment-extra{display:none;}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;display:flex;justify-content:space-between;align-items:center;
+  gap:1rem;font-size:.96rem;font-weight:600;color:var(--ink);transition:background .2s;
+}
+.faq-q:hover{background:#faf8ff;}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-a p{font-size:.88rem;color:var(--ink-3);margin:0 0 1rem;}
+
+/* 表单/CTA */
+.cta{
+  background:linear-gradient(135deg,#31136b,#5b21b6 60%,#7c3aed);color:#fff;border-radius:22px;
+  padding:2.6rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{font-size:clamp(1.3rem,2.2vw,1.8rem);margin-bottom:.6rem;}
+.cta p{color:#ddd3fb;font-size:.94rem;margin:0;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 180px;padding:.8rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#c8bcf0;}
+.cta-form input:focus{outline:none;border-color:#ffd7b0;background:rgba(255,255,255,.2);}
+
+/* 页脚 */
+footer.site-footer{background:#1a1230;color:#b9b0d4;padding:2.8rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;}
+.footer-grid h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;}
+.footer-grid p,.footer-grid li{font-size:.84rem;line-height:2;}
+.footer-grid a:hover{color:#ffd7b0;}
+.footer-brand .logo{color:#fff;margin-bottom:.8rem;}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* 浮动元素 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(91,33,182,.4);opacity:0;visibility:hidden;transition:.28s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1f1b2e;color:#fff;
+  padding:.7rem 1.3rem;border-radius:12px;font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  opacity:0;visibility:hidden;transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,14,40,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;padding:1.8rem;max-width:440px;width:100%;
+  box-shadow:0 26px 70px rgba(0,0,0,.35);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{font-size:1.12rem;margin-bottom:.6rem;}
+.modal p{font-size:.88rem;color:var(--ink-3);margin:0 0 1rem;}
+.modal .m-row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;}
+.modal-close{position:absolute;top:.9rem;right:1rem;font-size:1.2rem;color:var(--ink-3);}
+.modal-wrap{position:relative;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0;}
+  .hero-visual{max-width:560px;transform:none;}
+  .video-grid{grid-template-columns:repeat(2,1fr);}
+  .list-layout{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;padding:2rem 1.4rem;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .topbar .wrap{justify-content:center;text-align:center;}
+  .nav-toggle{display:block;}
+  nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 16px 30px rgba(60,40,120,.12);
+  }
+  nav.open{display:block;}
+  nav ul{flex-direction:column;padding:.6rem;gap:.15rem;}
+  nav a{padding:.8rem 1rem;}
+  section{padding:2.4rem 0;}
+  .video-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+  .hero-stats div strong{font-size:1.25rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-form{flex-direction:column;}
+  .cta-form input{flex:1 1 auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>91快手视频 · 每日挑选值得一看的短视频内容</span>
+    <span>内容更新：2026年12月</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="logo" href="#top" aria-label="91快手视频首页">
+      <span class="dot">91</span>91快手视频
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#discover">内容精选</a></li>
+        <li><a href="#ranking">热门榜单</a></li>
+        <li><a href="#topics">创作观察</a></li>
+        <li><a href="#comments">用户评论</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<!-- Hero -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap">
+    <div>
+      <span class="hero-tag">短视频聚合 · 每日更新 · 分类浏览</span>
+      <h1 id="heroTitle">91快手视频，把碎片时间变成<em>好看的内容时间</em></h1>
+      <p class="lead">
+        我们围绕快手短视频生态做内容整理与分类：生活方式、美食手艺、户外旅行、亲子日常、才艺表演、城市观察，
+        每一类都经过人工浏览与关键词标注，方便你按兴趣快速找到想看的片段。打开就能刷，喜欢就收藏，不用在信息流里反复翻找。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#discover">开始浏览内容</a>
+        <a class="btn btn-ghost" href="#topics">查看创作观察</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>6 大</strong><span>内容分类</span></div>
+        <div><strong>1200+</strong><span>整理视频条目</span></div>
+        <div><strong>每日</strong><span>榜单更新频率</span></div>
+      </div>
+    </div>
+    <figure class="hero-visual" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70"
+           alt="手机竖屏播放快手短视频的界面特写，画面上是生活类短视频内容" loading="eager" width="900" height="675">
+    </figure>
+  </div>
+</section>
+
+<!-- 内容精选（含搜索筛选） -->
+<section id="discover" aria-labelledby="discoverTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Content Discovery</span>
+      <h2 id="discoverTitle">91快手视频内容精选区</h2>
+      <p>输入关键词或点选分类，就能在下方列表里实时筛选。所有条目都按短视频主题归档，标题、简介与封面保持一致，方便快速判断是否值得点开。</p>
+    </div>
+
+    <div class="filter-panel">
+      <div class="search-row">
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="输入关键词，例如：美食、户外、亲子、手作…" aria-label="搜索短视频内容">
+        </div>
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <div class="chips" id="chipGroup" role="group" aria-label="内容分类筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="美食" type="button">美食</button>
+        <button class="chip" data-cat="户外" type="button">户外</button>
+        <button class="chip" data-cat="手作" type="button">手作</button>
+        <button class="chip" data-cat="亲子" type="button">亲子</button>
+        <button class="chip" data-cat="才艺" type="button">才艺</button>
+        <button class="chip" data-cat="城市" type="button">城市</button>
+      </div>
+      <p class="result-tip" id="resultTip">当前显示 8 条精选短视频内容</p>
+    </div>
+
+    <div class="video-grid" id="videoGrid">
+      <article class="video-card" data-cat="美食" data-keywords="美食 家常菜 烟火气 夜宵 街头小吃">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="夜市摊位上翻炒热食的美食短视频画面" loading="lazy" width="700" height="438">
+          <span class="badge">美食</span><span class="dur">02:14</span>
+        </div>
+        <div class="card-body">
+          <h3>深夜摊头的烟火气，一碗热汤面的完整制作</h3>
+          <p>从熬汤到拉面，镜头跟着摊主的一双手走完整个流程。食物特写之外，更多是等待的节奏与食客的闲聊。</p>
+          <div class="card-meta"><span>@烟火小灶</span><span>点赞 1284</span></div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" aria-label="点赞">♥ <span class="like-num">1284</span></button>
+            <button class="act save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            <button class="act share-btn" type="button" aria-label="分享">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-card" data-cat="户外" data-keywords="户外 露营 山野 徒步 骑行">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=700&q=70" alt="山野露营帐篷与篝火，户外短视频封面画面" loading="lazy" width="700" height="438">
+          <span class="badge">户外</span><span class="dur">04:36</span>
+        </div>
+        <div class="card-body">
+          <h3>山脊露营四小时：搭棚、生火、等一场云海</h3>
+          <p>记录一次轻量徒步的完整准备过程，装备清单、营地选择和天气判断都被放进镜头，适合新手参考。</p>
+          <div class="card-meta"><span>@野行记</span><span>点赞 962</span></div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" aria-label="点赞">♥ <span class="like-num">962</span></button>
+            <button class="act save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            <button class="act share-btn" type="button" aria-label="分享">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-card" data-cat="手作" data-keywords="手作 木工 陶艺 编织 工具 手工">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=70" alt="手工木作工具与木料的工作台，手作短视频画面" loading="lazy" width="700" height="438">
+          <span class="badge">手作</span><span class="dur">03:08</span>
+        </div>
+        <div class="card-body">
+          <h3>一块旧木板的重生：四十分钟做完一张边几</h3>
+          <p>木料处理、榫接、打磨与上油，每一步都留了特写。创作者在结尾说明失败的三次尝试。</p>
+          <div class="card-meta"><span>@木头日记</span><span>点赞 731</span></div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" aria-label="点赞">♥ <span class="like-num">731</span></button>
+            <button class="act save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            <button class="act share-btn" type="button" aria-label="分享">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-card" data-cat="亲子" data-keywords="亲子 育儿 家庭 陪伴 手工课">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1602052577122-f73b9710adba?auto=format&fit=crop&w=700&q=70" alt="家长与孩子在桌边做手工的亲子短视频画面" loading="lazy" width="700" height="438">
+          <span class="badge">亲子</span><span class="dur">02:52</span>
+        </div>
+        <div class="card-body">
+          <h3>周末亲子手工课：用纸板做一个会亮的小房子</h3>
+          <p>材料简单，步骤清楚。视频把安全提示放在开头，孩子动手的部分完整保留，没有剪掉。</p>
+          <div class="card-meta"><span>@小满的妈妈</span><span>点赞 1105</span></div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" aria-label="点赞">♥ <span class="like-num">1105</span></button>
+            <button class="act save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            <button class="act share-btn" type="button" aria-label="分享">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-card" data-cat="才艺" data-keywords="才艺 舞蹈 音乐 吉他 翻唱 舞台">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=700&q=70" alt="街头艺人抱着吉他表演的才艺短视频画面" loading="lazy" width="700" height="438">
+          <span class="badge">才艺</span><span class="dur">03:41</span>
+        </div>
+        <div class="card-body">
+          <h3>街头吉他三句翻唱，路人停下来听完的瞬间</h3>
+          <p>没有补录，只有现场原声。镜头在人群与演奏者之间切换，保留了结尾的道谢与掌声。</p>
+          <div class="card-meta"><span>@北岸声线</span><span>点赞 1546</span></div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" aria-label="点赞">♥ <span class="like-num">1546</span></button>
+            <button class="act save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            <button class="act share-btn" type="button" aria-label="分享">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-card" data-cat="城市" data-keywords="城市 街拍 通勤 夜景 记录 生活">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=70" alt="城市夜景街道与车流，城市观察类短视频封面" loading="lazy" width="700" height="438">
+          <span class="badge">城市</span><span class="dur">01:58</span>
+        </div>
+        <div class="card-body">
+          <h3>晚高峰之后的城市：六点半到九点的街道变化</h3>
+          <p>固定机位延时拍摄，配以简短的现场收音。视频用时间戳标出每一段人流的转折。</p>
+          <div class="card-meta"><span>@街角记录</span><span>点赞 684</span></div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" aria-label="点赞">♥ <span class="like-num">684</span></button>
+            <button class="act save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            <button class="act share-btn" type="button" aria-label="分享">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-card" data-cat="美食" data-keywords="美食 烘焙 面包 早餐 家庭厨房">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70" alt="刚出炉的面包与家庭烘焙场景的美食短视频画面" loading="lazy" width="700" height="438">
+          <span class="badge">美食</span><span class="dur">02:26</span>
+        </div>
+        <div class="card-body">
+          <h3>家用烤箱的早餐面包：发酵失败后我改了两个参数</h3>
+          <p>把水温、酵母用量和发酵时间做成表格贴在画面角落，全程可对照，适合第一次做面包的人。</p>
+          <div class="card-meta"><span>@早安烘焙室</span><span>点赞 498</span></div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" aria-label="点赞">♥ <span class="like-num">498</span></button>
+            <button class="act save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            <button class="act share-btn" type="button" aria-label="分享">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-card" data-cat="户外" data-keywords="户外 骑行 夕阳 海边 公路">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=700&q=70" alt="海边公路上骑行的自行车与夕阳，户外短视频画面" loading="lazy" width="700" height="438">
+          <span class="badge">户外</span><span class="dur">05:02</span>
+        </div>
+        <div class="card-body">
+          <h3>沿海公路骑行六十公里，中途只停了一次</h3>
+          <p>沿途记录补给点位置与风况，结尾分享了路线轨迹。全程佩戴头盔，画面稳定，适合当路线参考。</p>
+          <div class="card-meta"><span>@慢速车轮</span><span>点赞 812</span></div>
+          <div class="card-actions">
+            <button class="act like-btn" type="button" aria-label="点赞">♥ <span class="like-num">812</span></button>
+            <button class="act save-btn" type="button" aria-label="收藏">☆ 收藏</button>
+            <button class="act share-btn" type="button" aria-label="分享">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p class="empty-tip" id="emptyTip">没有找到匹配的短视频条目，换个关键词或点击“全部”重新浏览。</p>
+  </div>
+</section>
+
+<!-- 热门榜单 -->
+<section id="ranking" aria-labelledby="rankTitle" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Ranking</span>
+      <h2 id="rankTitle">91快手视频今日热度榜单</h2>
+      <p>榜单按收藏、点赞与完播表现综合排序，每日更新一次。排名只反映当天内容热度，不代表长期评价。</p>
+    </div>
+    <div class="list-layout">
+      <div class="rank-list">
+        <div class="rank-item">
+          <span class="rank-no">1</span>
+          <div class="r-txt"><strong>快手短视频里的街头篮球，三小时野球场实录</strong><span>运动 · 现场收音 · 完播率高</span></div>
+          <span class="r-num">热度 98.6</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">2</span>
+          <div class="r-txt"><strong>菜市场砍价教学，十五句实用口语表达</strong><span>生活 · 实用技巧 · 收藏量领先</span></div>
+          <span class="r-num">热度 96.2</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">3</span>
+          <div class="r-txt"><strong>旧衣改造复刻，三件卫衣换一件外套</strong><span>手作 · 步骤完整 · 评论区互动多</span></div>
+          <span class="r-num">热度 94.8</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">4</span>
+          <div class="r-txt"><strong>小城清晨四点半，早餐摊的第一锅豆浆</strong><span>美食 · 纪实风格 · 转发量上升</span></div>
+          <span class="r-num">热度 92.1</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">5</span>
+          <div class="r-txt"><strong>手写计时器挑战，专注四十五分钟不抬头</strong><span>学习 · 长镜头 · 夜间时段表现好</span></div>
+          <span class="r-num">热度 90.4</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">6</span>
+          <div class="r-txt"><strong>宠物日常抓拍，猫咪第一次遇见扫地机</strong><span>萌宠 · 短时长 · 完播率突出</span></div>
+          <span class="r-num">热度 88.7</span>
+        </div>
+      </div>
+      <aside class="aside-card">
+        <h3>如何判断一条短视频是否值得收藏</h3>
+        <p>我们建议从三个角度快速判断内容质量，再决定是否放进收藏夹。</p>
+        <ul>
+          <li>① 信息密度：能否在单条视频里学到可复用的方法</li>
+          <li>② 画面稳定：镜头是否清晰，声音是否能听清</li>
+          <li>③ 步骤完整：是否交代前置条件与失败经验</li>
+          <li>④ 标注清楚：时长、分类与主要内容是否一致</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 创作观察 -->
+<section id="topics" aria-labelledby="topicTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Creator Insights</span>
+      <h2 id="topicTitle">快手短视频创作观察</h2>
+      <p>围绕短视频的选题、拍摄与运营，我们把常见的经验整理成短文，帮助刚入门的创作者少走弯路。</p>
+    </div>
+    <div class="article-grid">
+      <article class="article-card">
+        <span class="date">2026 · 12 · 01</span>
+        <h3>竖屏短视频的前三秒，决定了八成完播率</h3>
+        <p>不少创作者把重点放在剪辑高潮，却忽略了开头。观察大量快手短视频样本后发现，前三秒交代清楚“这是什么、为什么值得看”，往往比后期的转场特效更能留住人。开头可以直接给结果、可以给冲突、也可以给问题，但不要铺垫太久。</p>
+        <a class="reader-link" href="#faq">查看相关问答 →</a>
+      </article>
+      <article class="article-card">
+        <span class="date">2026 · 11 · 26</span>
+        <h3>手机拍摄的三种稳定方案，成本从零到两百</h3>
+        <p>手持有呼吸感，但抖动过度会影响观看。最简单的方式是夹紧双肘、贴近身体；其次是利用桌面或栏杆做临时支撑；进阶方案是选用小型三脚架配合蓝牙遥控器。三种方法各有场景，室内口播与户外记录可以混用。</p>
+        <a class="reader-link" href="#discover">查看户外类内容 →</a>
+      </article>
+      <article class="article-card">
+        <span class="date">2026 · 11 · 18</span>
+        <h3>选题从生活里来，而不是从热门榜里来</h3>
+        <p>跟风选题带来的流量往往不稳定。观察那些持续更新的快手短视频账号，会发现它们的选题几乎都来自创作者自己熟悉的场景：会做饭就做菜，会修理就做维修，喜欢爬山就做路线。熟悉意味着细节，而细节正是内容可信的来源。</p>
+        <a class="reader-link" href="#ranking">查看热度榜单 →</a>
+      </article>
+      <article class="article-card">
+        <span class="date">2026 · 11 · 09</span>
+        <h3>评论区也是内容的一部分，别急着删掉质疑</h3>
+        <p>合理的质疑往往能带来二次创作灵感。有创作者在评论区被问“这样封口会不会漏”，于是补拍了一段测试短视频，反而获得了比原视频更高的播放量。与其删评，不如把问题变成下一条内容。</p>
+        <a class="reader-link" href="#comments">查看用户评论 →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 关联关键词 -->
+<section id="topics2" aria-labelledby="cloudTitle" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Keyword Map</span>
+      <h2 id="cloudTitle">常见搜索词与内容入口</h2>
+      <p>下面是浏览91快手视频时经常出现的搜索词，点击可直接跳转到对应内容区块。</p>
+    </div>
+    <div class="tag-cloud">
+      <a href="#discover">快手短视频精选</a>
+      <a href="#discover">短视频分类浏览</a>
+      <a href="#discover">美食短视频</a>
+      <a href="#discover">户外露营视频</a>
+      <a href="#discover">手作教程短视频</a>
+      <a href="#discover">亲子陪伴视频</a>
+      <a href="#discover">才艺表演合集</a>
+      <a href="#discover">城市街拍记录</a>
+      <a href="#ranking">快手热门视频榜</a>
+      <a href="#ranking">短视频收藏排行</a>
+      <a href="#topics">短视频拍摄技巧</a>
+      <a href="#topics">短视频选题方法</a>
+      <a href="#faq">短视频常见问题</a>
+    </div>
+  </div>
+</section>
+
+<!-- 评论 -->
+<section id="comments" aria-labelledby="commentTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Community</span>
+      <h2 id="commentTitle">用户评论与观看反馈</h2>
+      <p>来自观众与创作者的公开反馈，内容是真实的观看感受与使用建议。</p>
+    </div>
+    <div class="comment-box">
+      <div class="comment-item">
+        <div class="avatar">陈</div>
+        <div class="c-body">
+          <strong>陈小舟</strong><time>2026-12-02 21:14</time>
+          <p>分类做得比较细，按美食、户外这样分之后，找东西确实快了很多。希望能把时长也做成筛选项。</p>
+        </div>
+      </div>
+      <div class="comment-item">
+        <div class="avatar">林</div>
+        <div class="c-body">
+          <strong>林间行者</strong><time>2026-12-01 18:40</time>
+          <p>露营那条视频的装备清单很实用，我照着买了睡袋和防潮垫，第一次过夜没有被冻醒。</p>
+        </div>
+      </div>
+      <div class="comment-item">
+        <div class="avatar">周</div>
+        <div class="c-body">
+          <strong>周立</strong><time>2026-11-29 09:22</time>
+          <p>手作类的视频节奏偏慢，但正好适合边做事边听，不用一直盯着屏幕。</p>
+        </div>
+      </div>
+      <div class="hidden-comments" id="extraComments">
+        <div class="comment-item">
+          <div class="avatar">苏</div>
+          <div class="c-body">
+            <strong>苏木</strong><time>2026-11-27 14:05</time>
+            <p>亲子手工那几条真的省心，材料都是家里能找的，周末不用再临时到处买东西。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <div class="avatar">何</div>
+          <div class="c-body">
+            <strong>何原</strong><time>2026-11-25 20:31</time>
+            <p>榜单更新挺勤快的，我基本每天早上都来瞄一眼，看看昨天有没有漏掉的好内容。</p>
+          </div>
+        </div>
+      </div>
+      <p style="margin-top:.8rem">
+        <button class="btn btn-ghost" id="moreComments" type="button" style="background:var(--brand-soft);color:var(--brand);border:1px solid #d8ccf7">展开更多评论</button>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faqTitle" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faqTitle">关于91快手视频的常见问题</h2>
+      <p>整理了一些观众与创作者最常问到的问题，点击标题即可展开答案。</p>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">91快手视频上面的内容是怎么挑选的？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>内容由编辑团队按主题分类后人工浏览，结合画面清晰度、信息完整度和评论区反馈决定是否收录。每条视频只保留一个主要分类，避免重复出现在多个栏目。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">搜索不到想要的内容怎么办？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>可以先用更宽泛的词搜索，例如把“露营帐篷搭建”简化为“露营”，再配合分类按钮缩小范围。如果仍无结果，说明当前条目库中暂无匹配内容，后续更新会补充。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会保存下来吗？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>当前页面内的点赞与收藏是本地状态，刷新页面后会恢复初始数值，用于演示交互反馈。收藏状态切换后按钮会变为实心星标，便于确认操作成功。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">我自己的短视频可以推荐到这里吗？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>可以。点击页面底部的“提交作品”入口，填写作品主题、时长与简介即可。我们会按分类归档，并在内容符合要求时加入相应栏目。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">页面支持哪些移动端浏览方式？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>页面采用响应式布局，手机、平板与桌面端均可正常浏览。移动端导航会自动折叠为按钮，点击后可展开页内锚点菜单，卡片列表也会自动调整为单列排布。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section aria-labelledby="ctaTitle">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2 id="ctaTitle">把你的短视频放进91快手视频内容库</h2>
+        <p>填写联系邮箱，我们会发送投稿说明与内容规范。审核通过的作品将按主题分类展示，并有机会进入每日热度榜单。</p>
+      </div>
+      <form class="cta-form" id="ctaForm" novalidate>
+        <input type="email" id="ctaEmail" placeholder="请输入你的邮箱地址" aria-label="联系邮箱" required>
+        <button class="btn btn-primary" type="submit">提交作品</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="dot">91</span>91快手视频</div>
+        <p>围绕快手短视频生态的内容整理与分类平台，集中呈现生活、美食、户外、手作、亲子与才艺类内容，帮助你在有限时间里找到值得看的部分。</p>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#discover">美食短视频</a></li>
+          <li><a href="#discover">户外与露营</a></li>
+          <li><a href="#discover">手作与工具</a></li>
+          <li><a href="#discover">亲子陪伴</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快捷入口</h4>
+        <ul>
+          <li><a href="#ranking">今日热度榜单</a></li>
+          <li><a href="#topics">创作观察</a></li>
+          <li><a href="#comments">用户评论</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于内容</h4>
+        <ul>
+          <li>更新频率：每日一次</li>
+          <li>内容来源：公开短视频条目整理</li>
+          <li>版权说明：页面内容归原作者所有</li>
+          <li>联系方式：support@example.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 91快手视频 · 内容整理与分类平台</span>
+      <span>本页所有视频条目信息仅作展示用途，版权归原作者所有。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal modal-wrap">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交作品</h3>
+    <p id="modalText">请填写你的联系邮箱与作品简介，我们会在三个工作日内回复审核结果。</p>
+    <div class="m-row">
+      <button class="btn btn-ghost" id="modalCancel" type="button" style="background:var(--brand-soft);color:var(--brand);border:1px solid #d8ccf7">我知道了</button>
+      <button class="btn btn-primary" id="modalOk" type="button">确认提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "91快手视频",
+      "url": "https://www.example.com/",
+      "inLanguage": "zh-CN",
+      "description": "91快手视频聚合平台，汇集热门快手短视频、原创创作者作品与分类精选内容。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.example.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "91快手视频",
+      "url": "https://www.example.com/",
+      "description": "短视频内容整理与分类平台，提供快手短视频精选、分类浏览与热度榜单。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 1. 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('nav a').forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* ---------- 2. 搜索与分类筛选 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.video-card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var resultTip = document.getElementById('resultTip');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var qOk = (q === '') || (kw.toLowerCase().indexOf(q) !== -1);
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultTip.textContent = '当前显示 ' + shown + ' 条精选短视频内容' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- 3. 点赞 / 收藏 / 分享 ---------- */
+  function showToast(msg){
+    var toast = document.getElementById('toast');
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var likeNum = card.querySelector('.like-num');
+    var saveBtn = card.querySelector('.save-btn');
+    var shareBtn = card.querySelector('.share-btn');
+
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      var n = parseInt(likeNum.textContent, 10) || 0;
+      n = liked ? n + 1 : Math.max(0, n - 1);
+      likeNum.textContent = n;
+      likeBtn.setAttribute('aria-label', liked ? '取消点赞' : '点赞');
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+
+    shareBtn.addEventListener('click', function(){
+      showToast('已将短视频条目链接复制到剪贴板');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).catch(function(){});
+      }
+    });
+  });
+
+  /* ---------- 4. 评论展开 ---------- */
+  var moreComments = document.getElementById('moreComments');
+  var extraComments = document.getElementById('extraComments');
+  moreComments.addEventListener('click', function(){
+    var isHidden = extraComments.style.display !== 'block';
+    extraComments.style.display = isHidden ? 'block' : 'none';
+    moreComments.textContent = isHidden ? '收起评论' : '展开更多评论';
+  });
+
+  /* ---------- 5. FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? (ans.scrollHeight + 20) + 'px' : '0px';
+    });
+  });
+
+  /* ---------- 6. 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 7. 投稿弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalOk = document.getElementById('modalOk');
+  var ctaForm = document.getElementById('ctaForm');
+  var ctaEmail = document.getElementById('ctaEmail');
+
+  function openModal(){
+    modalMask.classList.add('show');
+    modalOk.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = ctaEmail.value.trim();
+    if(!val || val.indexOf('@') === -1){
+      showToast('请输入有效的邮箱地址后再提交');
+      ctaEmail.focus();
+      return;
+    }
+    openModal();
+  });
+  modalClose.addEventListener('click', closeModal);
+  modalCancel.addEventListener('click', closeModal);
+  modalOk.addEventListener('click', function(){
+    closeModal();
+    showToast('投稿信息已提交，我们会尽快回复');
+    ctaForm.reset();
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* ---------- 8. 导航高亮跟随 ---------- */
+  var sections = ['top','discover','ranking','topics','comments','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
