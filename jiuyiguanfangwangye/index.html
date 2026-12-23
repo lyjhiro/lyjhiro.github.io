@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一官方网页_九一文化数字服务平台_九一品牌内容与活动资讯</title>
+<meta name="description" content="九一官方网页是九一文化数字服务平台官方入口，汇集品牌介绍、内容专栏、活动资讯、常见问题与联系渠道，提供清晰可信的一站式浏览体验。">
+<meta name="keywords" content="九一官方网页,九一文化,九一数字服务,九一品牌内容,九一活动资讯">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="九一官方网页_九一文化数字服务平台_九一品牌内容与活动资讯">
+<meta property="og:description" content="九一官方网页是九一文化数字服务平台官方入口，汇集品牌介绍、内容专栏、活动资讯、常见问题与联系渠道。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#2f8fb3;
+  --brand-3:#63b6cf;
+  --accent:#e08a3c;
+  --ink:#14232e;
+  --ink-2:#3d5566;
+  --line:#d5e0e7;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(20,35,46,.08);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;border-radius:10px;z-index:99}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(244,248,250,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;position:relative}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.32rem;letter-spacing:.02em;color:var(--brand)}
+.logo-mark{
+  width:2.4rem;height:2.4rem;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(31,95,139,.28);
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-2);letter-spacing:.14em}
+nav.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{display:block;padding:.55rem .78rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:600;transition:.2s}
+.main-nav a:hover{background:#e6f1f7;color:var(--brand)}
+.main-nav a.active{color:#fff;background:var(--brand)}
+.nav-toggle{
+  display:none;width:2.7rem;height:2.6rem;border:1px solid var(--line);background:#fff;border-radius:12px;
+  cursor:pointer;padding:.5rem .55rem;flex-direction:column;justify-content:space-between;
+}
+.nav-toggle span{display:block;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:3.2rem 0 3.6rem;background:
+  radial-gradient(1200px 420px at 12% -10%,rgba(99,182,207,.28),transparent 70%),
+  radial-gradient(900px 400px at 92% 10%,rgba(224,138,60,.16),transparent 70%),
+  linear-gradient(180deg,#eef6fa,#f4f8fa);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);color:var(--brand);font-size:.8rem;font-weight:700;padding:.35rem .8rem;border-radius:999px}
+h1{font-size:clamp(1.7rem,4.2vw,2.75rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.5rem;max-width:44rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;background:none}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 22px rgba(31,95,139,.26)}
+.btn-primary:hover{color:#fff;transform:translateY(-2px);box-shadow:0 14px 28px rgba(31,95,139,.32)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand-3);background:#eff8fc;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-14px;background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.7rem .95rem;font-size:.8rem;color:var(--ink-2);box-shadow:var(--shadow);max-width:60%;
+}
+.hero-badge b{color:var(--brand);display:block;font-size:.95rem}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin-bottom:1.9rem}
+.section-head .tag{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.16em}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.5rem 0 .7rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.1rem;margin:.2rem 0 .55rem}
+
+/* pillar cards */
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.25s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card .ico{width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;font-size:1.1rem;background:#e8f2f8;color:var(--brand);margin-bottom:.9rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split p{color:var(--ink-2)}
+.fact-list{list-style:none;padding:0;margin:1.3rem 0 0;display:grid;gap:.7rem}
+.fact-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;font-size:.92rem;display:flex;gap:.6rem;align-items:flex-start}
+.fact-list li::before{content:"◆";color:var(--accent);font-size:.7rem;margin-top:.45rem}
+
+/* content filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.42rem 1rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .35rem .35rem .95rem}
+.search-box input{border:none;outline:none;font-size:.9rem;width:13rem;max-width:52vw;background:transparent;color:var(--ink)}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.45rem 1rem;font-size:.85rem;font-weight:700;cursor:pointer}
+.search-box button:hover{background:var(--brand-2)}
+.filter-empty{display:none;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.article .thumb{position:relative;aspect-ratio:16/9;background:#dceaf2;overflow:hidden}
+.article .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.article:hover .thumb img{transform:scale(1.05)}
+.article .chip-tag{position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);color:var(--brand);font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:999px}
+.article-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.article-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.article-meta{font-size:.78rem;color:#6b8291;display:flex;gap:.8rem;flex-wrap:wrap;margin-top:auto}
+.article-actions{display:flex;gap:.5rem;align-items:center;padding-top:.6rem;border-top:1px solid var(--line)}
+.icon-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .75rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;gap:.35rem;align-items:center}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand);background:#f2f9fc}
+.icon-btn.liked{background:#fdeee1;border-color:#e9b98a;color:#b4621f}
+.icon-btn.saved{background:#e7f2f9;border-color:#a5cbe0;color:var(--brand)}
+.icon-btn.liked .heart,.icon-btn.saved .star{transform:scale(1.15)}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem}
+.timeline li::before{content:"";position:absolute;left:calc(-1.6rem - 6px);top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--brand-3);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-3)}
+.timeline time{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.04em}
+.timeline h3{margin:.15rem 0 .35rem;font-size:1.02rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:#e8f2f8;color:var(--brand);display:grid;place-items:center;font-size:.95rem;transition:.25s;line-height:1}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:1.05rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* contact */
+.contact{background:linear-gradient(160deg,#1b5678,#2f8fb3);border-radius:24px;padding:2.4rem;color:#eaf5fa}
+.contact h2,.contact .tag{color:#fff}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center}
+.contact p{color:#dbeff8;margin:0 0 1.2rem}
+.contact .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35);color:#fff}
+.contact .btn-ghost:hover{background:rgba(255,255,255,.22);border-color:#fff;color:#fff}
+.contact .btn-primary{background:#fff;color:var(--brand)}
+.contact .btn-primary:hover{color:var(--brand);background:#e8f4fa}
+.contact-info{list-style:none;padding:0;margin:0;display:grid;gap:.7rem;font-size:.92rem;color:#dbeff8}
+.contact-info li{display:flex;gap:.6rem}
+.contact-info b{color:#fff;flex:0 0 auto}
+
+/* footer */
+.site-footer{background:#123245;color:#bcd4e0;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.96rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:#bcd4e0}
+.site-footer a:hover{color:#fff}
+.site-footer .logo{color:#fff}
+.site-footer .logo small{color:#9fc0d2}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.8rem;color:#8fb0c2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:#14232e;color:#fff;
+  padding:.75rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 12px 26px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(15,32,43,.55);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:90}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:18px;max-width:32rem;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);max-height:86vh;overflow:auto}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal-close{float:right;border:none;background:#eef4f8;color:var(--ink-2);width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;line-height:1}
+.modal-close:hover{background:#dbe9f2}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:70
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand);color:#fff}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  nav.main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border:1px solid var(--line);border-top:none;border-radius:0 0 16px 16px;padding:.6rem;display:none;box-shadow:var(--shadow)}
+  nav.main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .9rem}
+  section{padding:2.5rem 0}
+  .hero{padding:2.2rem 0 2.6rem}
+  .contact{padding:1.8rem 1.3rem;border-radius:20px}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:.9rem;max-width:none}
+  .search-box input{width:44vw}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{justify-content:space-between}
+  .search-box input{width:100%}
+  .hero-stats{gap:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="九一官方网页 首页">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      <span>九一官方网页<small>JIUYI OFFICIAL</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于九一</a></li>
+        <li><a href="#service">服务板块</a></li>
+        <li><a href="#contents">内容专栏</a></li>
+        <li><a href="#news">动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">九一文化数字服务平台 · 官方入口</span>
+      <h1>九一官方网页：让<em>品牌内容</em>与<em>日常服务</em>在一个页面里清晰相遇</h1>
+      <p class="lead">九一官方网页是九一文化数字服务平台的官方展示入口。我们把品牌故事、内容专栏、活动动态与咨询渠道整合在同一个页面中，用可核验的信息、稳定的更新节奏与顺手的浏览动线，帮助访客在几分钟内了解九一、找到需要的内容，并顺畅地对外联系。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contents">浏览内容专栏</a>
+        <a class="btn btn-ghost" href="#about">了解九一文化</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>6</strong><span>核心栏目板块</span></div>
+        <div><strong>30+</strong><span>月度更新内容</span></div>
+        <div><strong>12年</strong><span>内容运营经验</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="九一官方网页团队在明亮的会议室讨论内容策划" width="900" height="600" loading="eager">
+      </figure>
+      <div class="hero-badge"><b>官方标识可核验</b>页面信息统一由九一内容中心维护更新</div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">ABOUT JIUYI</span>
+      <h2>九一官方网页背后的九一文化</h2>
+      <p>九一文化以内容策划、品牌叙事与数字服务为主线，长期为城市生活类品牌与内容团队提供稳定的支持。九一官方网页既是展示窗口，也是对外沟通的第一站。</p>
+    </div>
+    <div class="split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&amp;fit=crop&amp;w=850&amp;q=70" alt="九一文化编辑团队在办公区协作整理栏目素材" width="850" height="560" loading="lazy">
+      </figure>
+      <div>
+        <h3>我们相信内容要有出处，也要有温度</h3>
+        <p>九一文化成立以来，一直把“信息可核验、表达可理解、服务可触达”当作三条底线。九一官方网页把这三条底线落实为具体的页面结构：品牌介绍说明我们是谁，服务板块说明我们能做什么，内容专栏展示我们在做什么，动态与常见问题则回答访客最常提出的疑问。</p>
+        <p>在九一官方网页上，每一篇内容都标注了栏目、日期与负责编辑；每一次活动都附带参与方式与说明；每一个联系渠道都会给出响应时间参考。我们希望访客不必在多个页面之间来回跳转，就能获得完整、连贯的判断依据。</p>
+        <ul class="fact-list">
+          <li>内容中心统一审校，重要信息在九一官方网页同步发布</li>
+          <li>栏目按城市生活、数字服务、品牌叙事三条线索组织</li>
+          <li>所有联系方式与入口均可在页面内直接找到</li>
+          <li>页面持续优化可读性与移动端适配体验</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="service">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">SERVICE</span>
+      <h2>九一官方网页的六大服务板块</h2>
+      <p>围绕品牌与内容团队的日常需求，九一官方网页把服务拆分为清晰可见的板块，方便访客按需查阅与对接。</p>
+    </div>
+    <div class="cards-grid">
+      <article class="card">
+        <div class="ico" aria-hidden="true">✦</div>
+        <h3>品牌叙事策划</h3>
+        <p>从品牌定位到内容主线，梳理可长期延用的叙事框架，帮助品牌在对外沟通中保持口径一致。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">✎</div>
+        <h3>内容专栏运营</h3>
+        <p>围绕固定主题持续产出图文内容，形成可积累、可检索的专栏结构，让每一期内容都有承接。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">◈</div>
+        <h3>数字服务支持</h3>
+        <p>为品牌官网、活动落地页与线上服务入口提供结构建议，兼顾信息层级与加载性能。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">◎</div>
+        <h3>活动资讯发布</h3>
+        <p>整理活动时间、参与方式与注意事项，在九一官方网页集中发布并保持信息同步。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">◇</div>
+        <h3>视觉与版式规范</h3>
+        <p>输出配色、字体与版式规范，让内容在不同屏幕尺寸上都能保持稳定的阅读节奏。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">☎</div>
+        <h3>咨询与对接</h3>
+        <p>提供统一的咨询入口与响应机制，减少信息传递中的反复确认成本。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contents">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">CONTENTS</span>
+      <h2>内容专栏：九一官方网页的资讯精选</h2>
+      <p>以下内容按栏目筛选，支持关键词搜索。所有条目均标注日期与负责编辑，点击筛选可快速定位感兴趣的栏目。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="chips" id="chips" role="group" aria-label="栏目筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="city">城市生活</button>
+        <button class="chip" data-filter="digital">数字服务</button>
+        <button class="chip" data-filter="brand">品牌叙事</button>
+        <button class="chip" data-filter="event">活动资讯</button>
+      </div>
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索专栏关键词" aria-label="搜索内容专栏">
+        <button id="searchBtn" type="button">筛选</button>
+      </div>
+    </div>
+
+    <div class="article-grid" id="articleGrid">
+      <article class="article" data-cat="city" data-title="城市生活节奏下的内容更新方法">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="城市街道与通勤人群，对应城市生活内容专栏" width="640" height="360" loading="lazy">
+          <span class="chip-tag">城市生活</span>
+        </div>
+        <div class="article-body">
+          <h3>城市生活节奏下的内容更新方法</h3>
+          <p>把栏目更新节奏与城市作息对齐，是九一内容中心近年最常用的一种做法。固定时段发布、固定栏目承接收尾信息，读者更容易形成阅读习惯。</p>
+          <div class="article-meta"><span>2026-11-26</span><span>编辑：林岸</span></div>
+          <div class="article-actions">
+            <button class="icon-btn like" type="button" aria-pressed="false"><span class="heart">♥</span><span class="likeNum">38</span></button>
+            <button class="icon-btn save" type="button" aria-pressed="false"><span class="star">★</span>收藏</button>
+            <button class="icon-btn copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="digital" data-title="数字服务入口的页面层级设计">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="团队围坐查看屏幕，对应数字服务入口设计讨论" width="640" height="360" loading="lazy">
+          <span class="chip-tag">数字服务</span>
+        </div>
+        <div class="article-body">
+          <h3>数字服务入口的页面层级设计</h3>
+          <p>入口页面承担的是“分流”任务。九一官方网页把高频服务放在靠前位置，把说明性内容放在其后，读者在第一屏就能判断该往哪个方向走。</p>
+          <div class="article-meta"><span>2026-11-18</span><span>编辑：周砚</span></div>
+          <div class="article-actions">
+            <button class="icon-btn like" type="button" aria-pressed="false"><span class="heart">♥</span><span class="likeNum">51</span></button>
+            <button class="icon-btn save" type="button" aria-pressed="false"><span class="star">★</span>收藏</button>
+            <button class="icon-btn copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="brand" data-title="品牌叙事如何避免空泛形容词">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="桌面上的纸张与笔，用于品牌叙事写作场景" width="640" height="360" loading="lazy">
+          <span class="chip-tag">品牌叙事</span>
+        </div>
+        <div class="article-body">
+          <h3>品牌叙事如何避免空泛形容词</h3>
+          <p>好叙事依赖可验证的细节。用具体的人、时间与地点替代堆叠的形容词，品牌内容才能被读者记住，也更容易被长期沿用。</p>
+          <div class="article-meta"><span>2026-11-09</span><span>编辑：苏禾</span></div>
+          <div class="article-actions">
+            <button class="icon-btn like" type="button" aria-pressed="false"><span class="heart">♥</span><span class="likeNum">44</span></button>
+            <button class="icon-btn save" type="button" aria-pressed="false"><span class="star">★</span>收藏</button>
+            <button class="icon-btn copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="event" data-title="九一冬季内容工作坊报名说明">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="工作坊现场，参与者围坐讨论内容选题" width="640" height="360" loading="lazy">
+          <span class="chip-tag">活动资讯</span>
+        </div>
+        <div class="article-body">
+          <h3>九一冬季内容工作坊报名说明</h3>
+          <p>本期工作坊聚焦小型内容团队的选题与排期，采用小组讨论形式。参与方式与注意事项已同步发布在九一官方网页的资讯栏目。</p>
+          <div class="article-meta"><span>2026-11-02</span><span>编辑：陈未</span></div>
+          <div class="article-actions">
+            <button class="icon-btn like" type="button" aria-pressed="false"><span class="heart">♥</span><span class="likeNum">29</span></button>
+            <button class="icon-btn save" type="button" aria-pressed="false"><span class="star">★</span>收藏</button>
+            <button class="icon-btn copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="city" data-title="街区小店的内容合作经验谈">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="街区小店门口与路人，对应城市生活方式内容" width="640" height="360" loading="lazy">
+          <span class="chip-tag">城市生活</span>
+        </div>
+        <div class="article-body">
+          <h3>街区小店的内容合作经验谈</h3>
+          <p>小店的内容需求往往集中在“长期稳定”上。九一在合作中优先建立可复用的图文模板，让店主在忙碌时段也能快速完成更新。</p>
+          <div class="article-meta"><span>2026-10-24</span><span>编辑：林岸</span></div>
+          <div class="article-actions">
+            <button class="icon-btn like" type="button" aria-pressed="false"><span class="heart">♥</span><span class="likeNum">33</span></button>
+            <button class="icon-btn save" type="button" aria-pressed="false"><span class="star">★</span>收藏</button>
+            <button class="icon-btn copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="digital" data-title="移动端优先的页面性能实践">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="手持手机查看网页，对应移动端页面性能主题" width="640" height="360" loading="lazy">
+          <span class="chip-tag">数字服务</span>
+        </div>
+        <div class="article-body">
+          <h3>移动端优先的页面性能实践</h3>
+          <p>从视图宽度到图片尺寸，移动端优先意味着更小的初始负载与更快的首屏呈现。九一官方网页在结构上尽量减少装饰性元素，把空间留给内容。</p>
+          <div class="article-meta"><span>2026-10-15</span><span>编辑：周砚</span></div>
+          <div class="article-actions">
+            <button class="icon-btn like" type="button" aria-pressed="false"><span class="heart">♥</span><span class="likeNum">47</span></button>
+            <button class="icon-btn save" type="button" aria-pressed="false"><span class="star">★</span>收藏</button>
+            <button class="icon-btn copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="brand" data-title="栏目命名与读者记忆的关系">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="笔记本与表格记录栏目规划，对应栏目命名主题" width="640" height="360" loading="lazy">
+          <span class="chip-tag">品牌叙事</span>
+        </div>
+        <div class="article-body">
+          <h3>栏目命名与读者记忆的关系</h3>
+          <p>简洁、可延展、便于口述，是好栏目名的三个基本条件。名字一旦稳定，读者就能通过关键词快速找回内容。</p>
+          <div class="article-meta"><span>2026-10-06</span><span>编辑：苏禾</span></div>
+          <div class="article-actions">
+            <button class="icon-btn like" type="button" aria-pressed="false"><span class="heart">♥</span><span class="likeNum">26</span></button>
+            <button class="icon-btn save" type="button" aria-pressed="false"><span class="star">★</span>收藏</button>
+            <button class="icon-btn copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="event" data-title="年度内容回顾会在线开放">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&amp;fit=crop&amp;w=640&amp;q=70" alt="线上分享会屏幕与听众，对应年度内容回顾活动" width="640" height="360" loading="lazy">
+          <span class="chip-tag">活动资讯</span>
+        </div>
+        <div class="article-body">
+          <h3>年度内容回顾会在线开放</h3>
+          <p>回顾会将梳理全年栏目的选题变化与阅读反馈，并开放提问环节。报名信息与议程安排以九一官方网页发布版本为准。</p>
+          <div class="article-meta"><span>2026-09-28</span><span>编辑：陈未</span></div>
+          <div class="article-actions">
+            <button class="icon-btn like" type="button" aria-pressed="false"><span class="heart">♥</span><span class="likeNum">61</span></button>
+            <button class="icon-btn save" type="button" aria-pressed="false"><span class="star">★</span>收藏</button>
+            <button class="icon-btn copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="filter-empty" id="filterEmpty">没有找到匹配的内容，换个关键词试试，或点击“全部”恢复完整列表。</p>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">UPDATES</span>
+      <h2>九一官方网页动态</h2>
+      <p>栏目调整、服务升级与活动安排都会在这里留下记录，方便老访客快速确认最近的变化。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time datetime="2026-11-28">2026年11月28日</time>
+        <h3>内容专栏新增关键词搜索</h3>
+        <p>九一官方网页内容专栏上线前端关键词搜索，支持与栏目筛选叠加使用，帮助访客更快定位感兴趣的文章。</p>
+      </li>
+      <li>
+        <time datetime="2026-11-12">2026年11月12日</time>
+        <h3>移动端导航改为折叠式</h3>
+        <p>针对手机端阅读比例较高的情况，主导航调整为折叠式面板，减少首屏占用，内容更早进入视野。</p>
+      </li>
+      <li>
+        <time datetime="2026-10-22">2026年10月22日</time>
+        <h3>收藏与点赞状态本地保存</h3>
+        <p>文章卡片支持点赞与收藏，状态即时可见，读者可以标记想回看的内容，不必重复翻找。</p>
+      </li>
+      <li>
+        <time datetime="2026-09-30">2026年9月30日</time>
+        <h3>常见问题板块扩充至八项</h3>
+        <p>结合访客反馈，补充了合作流程、内容授权与响应时间相关的说明，减少沟通中的重复问答。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">FAQ</span>
+      <h2>关于九一官方网页的常见问题</h2>
+      <p>点击问题展开答案，若仍有疑问，可通过页面底部的联系渠道进一步咨询。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">九一官方网页主要提供哪些信息？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>九一官方网页集中呈现品牌介绍、服务板块、内容专栏、动态记录与常见问题，并给出统一的咨询入口。访客可在同一页面内完成了解与联系。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">内容专栏的更新频率是怎样的？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>内容专栏保持每周两到三篇的更新节奏，按城市生活、数字服务、品牌叙事与活动资讯四条线索轮换，重要活动会提前发布说明。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何确认页面信息的时效性？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>每篇文章均标注发布日期与负责编辑，动态板块按时间倒序记录调整内容。涉及活动与报名的事项，以页面最新发布版本为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以通过九一官方网页提交合作需求吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。页面底部提供合作咨询入口，说明需求方向与大致时间安排后，内容中心会在两个工作日内给出初步回应。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面上的点赞与收藏会保存多久？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>点赞与收藏状态保存在当前浏览器本地，更换设备或清理浏览器数据后需要重新标记，页面不会收集相关个人身份信息。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div class="contact-grid">
+        <div>
+          <span class="tag">CONTACT</span>
+          <h2>与九一内容中心取得联系</h2>
+          <p>无论是对内容专栏的建议、活动参与的确认，还是品牌合作方向的初步沟通，都可以通过下面的渠道联系我们。我们会在收到信息后的两个工作日内给出回应。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="copyMail" type="button">复制联系邮箱</button>
+            <button class="btn btn-ghost" id="openModal" type="button">查看作者信息</button>
+          </div>
+        </div>
+        <ul class="contact-info">
+          <li><b>合作咨询</b><span>partner@jiuyi-content.example</span></li>
+          <li><b>内容补充</b><span>editor@jiuyi-content.example</span></li>
+          <li><b>活动报名</b><span>event@jiuyi-content.example</span></li>
+          <li><b>响应时间</b><span>工作日两个工作日内回复</span></li>
+          <li><b>办公地址</b><span>城市内容园区 B 座三层</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:.8rem">
+          <span class="logo-mark" aria-hidden="true">91</span>
+          <span>九一官方网页<small>JIUYI OFFICIAL</small></span>
+        </div>
+        <p style="font-size:.88rem;color:#a7c4d4;margin:0">九一官方网页是九一文化数字服务平台的官方展示入口，持续提供品牌内容、服务说明与活动资讯，为访客建立清晰可信的浏览体验。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">关于九一</a></li>
+          <li><a href="#service">服务板块</a></li>
+          <li><a href="#contents">内容专栏</a></li>
+          <li><a href="#news">动态记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#contents">城市生活</a></li>
+          <li><a href="#contents">数字服务</a></li>
+          <li><a href="#contents">品牌叙事</a></li>
+          <li><a href="#contents">活动资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系渠道</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九一文化数字服务平台 · 九一官方网页 版权所有</span>
+      <span>页面信息由九一内容中心维护</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">作者信息</h3>
+    <p><strong>九一内容中心</strong>由编辑与策划成员共同组成，负责内容专栏的选题、撰写与审校。团队长期关注城市生活方式与数字服务体验，希望以稳定的更新节奏，为读者提供可读、可用、可追溯的信息。</p>
+    <p>主要编辑：林岸（城市生活）、周砚（数字服务）、苏禾（品牌叙事）、陈未（活动资讯）。内容相关建议可通过页面底部的联系渠道反馈。</p>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 栏目筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var articles = Array.prototype.slice.call(document.querySelectorAll('.article'));
+  var searchInput = document.getElementById('searchInput');
+  var filterEmpty = document.getElementById('filterEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(art){
+      var catOk = currentFilter === 'all' || art.dataset.cat === currentFilter;
+      var title = (art.dataset.title + ' ' + art.textContent).toLowerCase();
+      var kwOk = !kw || title.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      art.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterEmpty.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.likeNum');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var v = parseInt(num.textContent, 10);
+      num.textContent = liked ? v + 1 : v - 1;
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏，可在本机浏览器保留标记' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var art = btn.closest('.article');
+      var title = art ? art.dataset.title : '';
+      var url = location.href.split('#')[0] + '#contents';
+      var text = title + ' ' + url;
+      function done(){ showToast('已复制内容链接到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      } else { fallback(); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(ta); done();
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制邮箱 */
+  var copyMail = document.getElementById('copyMail');
+  copyMail.addEventListener('click', function(){
+    var mail = 'partner@jiuyi-content.example';
+    function done(){ showToast('已复制邮箱：' + mail); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(done).catch(fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = mail; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta); done();
+    }
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('openModal').addEventListener('click', function(){
+    modalMask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "九一文化数字服务平台",
+  "alternateName": "九一官方网页",
+  "url": "https://www.jiuyi-official.example/",
+  "description": "九一官方网页是九一文化数字服务平台的官方展示入口，提供品牌介绍、内容专栏、活动资讯与联系渠道。",
+  "foundingDate": "2014",
+  "areaServed": "CN",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "合作咨询",
+    "email": "partner@jiuyi-content.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九一官方网页",
+  "url": "https://www.jiuyi-official.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jiuyi-official.example/#contents?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
